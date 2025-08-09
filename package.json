@@ -1,0 +1,22 @@
+{
+  "name": "race-demo",
+  "version": "1.0.0",
+  "description": "Minimal repo demonstrating a subtle race condition / async bug for testing models",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "reproduce": "node scripts/reproduce.js"
+  },
+  "author": "You",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
